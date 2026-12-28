@@ -2,6 +2,27 @@
 
 A destination-first series connecting statistical and machine-learning metrics to scientific interpretation. All numerical examples are synthetic learning examples, not published experimental findings.
 
+A reference table researchers can revisit when writing your results sections.
+
+## From Scientific Questions to Evaluation Metrics
+
+Evaluation metrics should not be selected simply because they are commonly used in research papers. Each metric should address a specific scientific question and provide meaningful evidence to support the research findings.
+
+| Scientific Question | Appropriate Evaluation Metric |
+|---|---|
+| How often does the model predict correctly? | Accuracy |
+| Does the model recognise minority classes? | Balanced Accuracy, Macro F1, Per-class Recall |
+| How many identified cases are genuine? | Precision |
+| How many actual cases are detected? | Recall |
+| How well are precision and recall balanced? | F1-score |
+| How well does the model rank examples? | ROC-AUC, PR-AUC, Average Precision |
+| How variable are repeated experiments? | Standard Deviation (SD) |
+| How uncertain is the estimated mean? | Standard Error (SE), Confidence Interval (CI) |
+| Is the observed improvement supported by statistical evidence? | Paired Differences, Confidence Intervals, Statistical Tests |
+| Is the improvement practically worthwhile? | Effect Size, Computational and Communication Overhead |
+| How far do local models move from the global model? | Explicitly Defined Client-Drift Metric |
+
+> **UnfoldQL Philosophy:** Do not simply calculate a metric because it appears in other research papers. Understand why it exists, what it measures, what it cannot reveal, and how it contributes to answering your scientific question.
 ## Articles
 
 1. [Where Exactly Is Our Model Making Mistakes?](01-confusion-matrix.md)
