@@ -2,11 +2,7 @@
 
 *UnfoldQL · Beyond the Numbers: Understanding Research Metrics · Article 01*
 
-## Your destination
-
-Read a confusion matrix as four distinct types of decisions rather than a collection of counts.
-
-## Start with a question
+Let's read a confusion matrix as four distinct types of decisions rather than a collection of counts.
 
 Imagine an intrusion detector examining 100 connections. Ten are attacks. It detects eight of them, misses two, and incorrectly flags four normal connections. Before asking how good the detector is, we need to know what kinds of mistakes it makes.
 
